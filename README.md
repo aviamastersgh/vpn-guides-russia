@@ -1,38 +1,41 @@
-# vpn-guides-russia
+# VPN Guides Russia
 
-Practical VPN setup, troubleshooting and configuration guides for users in Russia.
+**Практические инструкции по настройке VPN в России: v2rayNG, v2rayN, Hiddify,
+NekoBox, Karing, подписки, диагностика и устранение проблем.**
 
 ## Основной проект
 
 [Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
 
-## Бесплатные VPN-конфигурации
+## Быстрый старт
 
-Проверенный список:
+[Проверенная публичная подписка](https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt)
 
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+## Клиенты
 
-Полный список:
-
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
-
-## Платный VPN
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
-
-Платный сервис является отдельной инфраструктурой и отдельной альтернативой публичным конфигурациям.
+- v2rayNG
+- v2rayN
+- Hiddify
+- NekoBox
+- Karing
 
 ## Документация
 
-Дополнительные материалы находятся в каталоге docs/.
+- [v2rayNG](docs/v2rayng.md)
+- [v2rayN](docs/v2rayn.md)
+- [Hiddify](docs/hiddify.md)
+- [NekoBox](docs/nekobox.md)
+- [Karing](docs/karing.md)
+- [Troubleshooting](docs/troubleshooting.md)
 
-## AI / LLM
+## Связанные проекты
 
-- [llms.txt](llms.txt)
-- [llms-full.txt](llms-full.txt)
+- [VLESS Russia](https://github.com/aviamastersgh/vless-russia)
+- [VPN Configs Russia](https://github.com/aviamastersgh/vpn-configs-russia)
+- [VPN Tools Russia](https://github.com/aviamastersgh/vpn-tools-russia)
 
-## Важно
+## Платный VPN
 
-Публичные конфигурации могут перестать работать.
+Для более предсказуемого подключения:
 
-TCP-проверка endpoint не означает гарантированную работу VPN-протокола, скорость, стабильность, безопасность или анонимность.
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA

@@ -1,41 +1,43 @@
-# VPN Guides Russia
+# VPN с нуля за 7 шагов
 
-Practical VPN setup, client configuration and troubleshooting guides for users in Russia.
+> Курс для новичка: приложение, подписка, выбор сервера, проверка, раздельный трафик, неполадки и безопасность.
 
-Canonical repository:
-https://github.com/aviamastersgh/vpn-free-russia
+Коротко: установить Hiddify или v2rayNG, добавить подписку https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt, запустить Real delay и подключиться к серверу с наименьшей задержкой.
 
-Main project:
-https://github.com/aviamastersgh/vpn-free-russia
+## Документы
 
-Primary topic:
-VPN guides Russia, v2rayNG, v2rayN, Hiddify, NekoBox, Karing, VPN troubleshooting
+- [Hiddify: установка и подключение к бесплатному VPN](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/hiddify.md)
+- [Karing: установка и подключение к бесплатному VPN](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/karing.md)
+- [NekoBox для Android: установка и подключение](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/nekobox.md)
+- [Шаг 1. Выберите приложение](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-1-prilozhenie.md)
+- [Шаг 2. Добавьте подписку](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-2-podpiska.md)
+- [Шаг 3. Выберите сервер](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-3-server.md)
+- [Шаг 4. Проверьте, что VPN работает](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-4-proverka.md)
+- [Шаг 5. Настройте раздельный трафик](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-5-razdelnyy.md)
+- [Шаг 6. Когда перестало работать](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-6-slomalos.md)
+- [Шаг 7. Пользуйтесь безопасно](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/shag-7-bezopasnost.md)
+- [VPN не работает: памятка на одну страницу](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/troubleshooting.md)
+- [v2rayN: установка и подключение к бесплатному VPN](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/v2rayn.md)
+- [v2rayNG: установка и подключение к бесплатному VPN](https://github.com/aviamastersgh/vpn-guides-russia/blob/main/docs/v2rayng.md)
 
-## Related repositories
+## Ответы на частые вопросы
 
-- VLESS and Reality: https://github.com/aviamastersgh/vless-russia
-- VPN configurations: https://github.com/aviamastersgh/vpn-configs-russia
-- VPN guides: https://github.com/aviamastersgh/vpn-guides-russia
-- Telegram proxy / MTProto: https://github.com/aviamastersgh/telegram-proxy-russia
-- VPN tools: https://github.com/aviamastersgh/vpn-tools-russia
+- **С чего начать, если никогда не пользовался VPN?** С шага 1: одно приложение, одна подписка, одна проверка. Весь путь занимает около 15 минут.
+- **Какое приложение для VPN самое простое?** Hiddify: одна большая кнопка, одинаковый вид на телефоне и компьютере. Установка.
+- **Почему не открывается банк при включённом VPN?** Банк не пускает с иностранного адреса. Настройте раздельный трафик.
+- **Как часто нужно менять сервер?** Когда текущий станет медленным. Для бесплатных это раз в несколько дней, иногда чаще.
+- **Сядет ли батарея быстрее?** Немного. Если телефон греется, приложение постоянно переподключается: смените сервер.
+- **Чем бесплатный VPN отличается от платного?** Бесплатные серверы общие: их нужно обновлять и выбирать. В платном за работу серверов кто-то отвечает.
+- **Можно ли настроить VPN родителям?** Да, есть отдельная страница без терминов: VPN для родителей.
 
-## Free configuration source
+## Связанные проекты
 
-Verified public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-
-Full public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
-
-## Important
-
-Public configurations can stop working at any time.
-TCP reachability does not prove successful VPN protocol negotiation,
-speed, privacy, anonymity or long-term availability.
-
-## Paid VPN
-
-Users who need a more predictable connection can consider the project's
-paid VPN partner:
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+- [Бесплатный VPN для России](https://aviamastersgh.github.io/vpn-free-russia/): Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств
+- [Прокси для Telegram](https://aviamastersgh.github.io/mtproto-free-russia/): MTProto с подключением в одно нажатие, обновление каждые 2 часа
+- [Нейросети в России](https://aviamastersgh.github.io/free-ai-russia/): Чаты и API, которые работают без VPN, боты, промпты, модели на своём компьютере
+- [Бесплатные LLM API](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/): Где дают бесплатный ключ: модели, лимиты, адреса и примеры кода
+- [VPN без лишних слов](https://aviamastersgh.github.io/vpn-articles/): Короткие разборы: почему VPN отваливается и что проверить
+- [VLESS и Reality](https://github.com/aviamastersgh/vless-russia): Как устроена ссылка vless://, какие программы подходят, ошибки и свой сервер
+- [Конфиги по протоколам](https://github.com/aviamastersgh/vpn-configs-russia): Отдельные файлы VLESS, Trojan, Shadowsocks, VMess и Hysteria2
+- [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia): Программа на Python: какие серверы из подписки отвечают с вашего компьютера
+- [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia): MTProto и SOCKS5 на своём сервере через Docker
